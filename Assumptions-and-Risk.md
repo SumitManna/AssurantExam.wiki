@@ -1,4 +1,4 @@
-### Assumptions and Relative assessment of risk:
+### Assumptions and Risk:
 
 **JSON File Structure:** Assumed that the JSON files for promotions, coupons, tax rates, products, clients, and states follow a specific structure and naming convention. 
 
