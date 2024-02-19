@@ -15,3 +15,7 @@ _Risk:_ Moderate risk. If the configuration in the appsettings file is incorrect
 **Client Details:** Assumed that client details stored in the JSON file accurately represent the states from which orders originate.
  
 _Risk:_ Low to moderate risk. Incorrect client details may lead to incorrect tax calculations or discount application if orders are associated with the wrong states.
+
+**Technology Stack:** Assumed that the application is written in .NET 8.0 version. 
+
+_Risk:_ If the application is built on a specific version of .NET, it requires .NET 8.0 to be installed on the system where it will run. Failure to ensure the correct version of .NET is installed may result in compatibility issues or failure to execute the application.
