@@ -18,4 +18,8 @@ _Risk:_ Low to moderate risk. Incorrect client details may lead to incorrect tax
 
 **Technology Stack:** Assumed that the application is written in .NET 8.0 version. 
 
-_Risk:_ If the application is built on a specific version of .NET, it requires .NET 8.0 to be installed on the system where it will run. Failure to ensure the correct version of .NET is installed may result in compatibility issues or failure to execute the application.
+_Risk:_ Low risk. If the application is built on a specific version of .NET, it requires .NET 8.0 to be installed on the system where it will run. Failure to ensure the correct version of .NET is installed may result in compatibility issues or failure to execute the application.
+
+**Discount Percentage Representation:** Assumed that discount percentages are represented as decimal values, such as 0.10 for 10%. 
+
+_Risk:_ Low risk. If there is ambiguity or inconsistency in the representation of discount percentages, it may lead to confusion for users or incorrect calculations.
